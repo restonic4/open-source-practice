@@ -2187,6 +2187,7 @@ A GitHub conflict is when people make changes to the same area or line in a file
   - [Remocwen Nedearb](https://github.com/bnewc)
   - [Remus Muthomi](https://github.com/Remusmt)
   - [Remy Dale](https://github.com/theremyd)
+  - [restonic4](https://github.com/restonic4)
   - [Revati Deshmukh](https://github.com/revati-deshmukh)
   - [Rhythm Saini](https://github.com/Rhythm483)
   - [Riadh Laabidi](https://github.com/riadh26)
